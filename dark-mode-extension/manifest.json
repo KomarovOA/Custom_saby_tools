@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Saby Blockly Dark Mode",
+  "version": "1.1",
+  "description": "Тёмная тема для редактора Blockly на saby.ru.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Тёмная тема"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.saby.ru/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
